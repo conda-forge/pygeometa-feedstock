@@ -1,14 +1,14 @@
 {% set python_min = "3.12" %}
 {% set name = "pygeometa" %}
-{% set version = "0.21.1" %}
+{% set version = "0.22.0" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/pygeometa-{{ version }}.tar.gz
-  sha256: 7ea07aca549c2ec132d078e3960c0f1a27549ae0d51fd7d74f1f9f5e012dfbfe
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/pygeometa-{{ version }}.tar.gz
+  sha256: dad6240836b2e1125dd2d916ed61c380781e41589189dfae38157dce2f45f387
 
 build:
   number: 0
